@@ -1,0 +1,1 @@
+import{t as e}from"./gdscript-C50zmk0B.js";export{e as default};

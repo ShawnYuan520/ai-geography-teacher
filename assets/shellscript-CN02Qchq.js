@@ -1,0 +1,1 @@
+import{t as e}from"./shellscript-CtFZz6e1.js";export{e as default};

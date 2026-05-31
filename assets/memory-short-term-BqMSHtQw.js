@@ -1,0 +1,2 @@
+import{C as e,Pt as t,X as n,j as r}from"./vue.runtime.esm-bundler-Dq8_DP2J.js";import{I as i}from"./components-zpZs93OE.js";import{t as a}from"./route-block-BS30UHd9.js";var o=r({__name:`memory-short-term`,setup(r){return(r,a)=>(n(),e(t(i)))}});typeof a==`function`&&a(o);var s=o;export{s as default};
+//# sourceMappingURL=memory-short-term-BqMSHtQw.js.map

@@ -1,0 +1,2 @@
+import{Pt as e,lt as t}from"./vue.runtime.esm-bundler-Dq8_DP2J.js";import{C as n,p as r}from"./dist-DYUg2Ipu.js";function i(i,a,o){let s=r(i,e(a),o),c=n(s),{resume:l,pause:u}=t(c,e=>s.value=e,o);return t(s,e=>{u(),c.value=e,l()},o),c}export{i as t};
+//# sourceMappingURL=use-local-storage-manual-reset-BLe8_0ec.js.map

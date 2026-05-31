@@ -1,0 +1,1 @@
+import{t as e}from"./live2d-preview-tOOs85OS.js";export{e as loadLive2DModelPreview};

@@ -1,0 +1,1 @@
+import{t as e}from"./vrm-preview-YO1XETBz.js";export{e as loadVrmModelPreview};

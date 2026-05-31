@@ -1,0 +1,2 @@
+import{C as e,Pt as t,X as n,j as r}from"./vue.runtime.esm-bundler-Dq8_DP2J.js";import{n as i}from"./vue-router-CxcU0D79.js";var a=r({__name:`plain`,setup(r){return(r,a)=>(n(),e(t(i)))}});export{a as default};
+//# sourceMappingURL=plain-e7aKtwWC.js.map

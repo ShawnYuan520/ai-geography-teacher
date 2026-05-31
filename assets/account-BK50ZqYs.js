@@ -1,0 +1,2 @@
+import{C as e,X as t,j as n}from"./vue.runtime.esm-bundler-Dq8_DP2J.js";import{c as r}from"./vue-router-CxcU0D79.js";import{c as i,o as a}from"./auth-BpoxISca.js";import{t as o}from"./route-block-BS30UHd9.js";import{t as s}from"./account-settings-page-E5rNxJm7.js";var c=n({__name:`index`,setup(n){let o=i(),c=r();function l(){o.needsLogin=!0}async function u(){await a(),c.push(`/settings`)}return(n,r)=>(t(),e(s,{onLogin:l,onLogout:u}))}});typeof o==`function`&&o(c);var l=c;export{l as default};
+//# sourceMappingURL=account-BK50ZqYs.js.map

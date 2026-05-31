@@ -1,0 +1,1 @@
+import{t as e}from"./html-derivative-BT19ygnA.js";export{e as default};

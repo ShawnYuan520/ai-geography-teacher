@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="UTF-8" />
+    <title>地小理 - AI地理教师</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="description" content="地小理 - 基于AI的智能地理教师，支持语音对话、知识问答和互动测验。">
+    <meta name="apple-mobile-web-app-title" content="地小理" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="rgb(18,18,18)" id="themeColor" />
+    <!-- 自动配置：从 config.json 加载 API Key -->
+    <script>
+    (async function() {
+      try {
+        const resp = await fetch('config.json')
+        if (resp.ok) {
+          const cfg = await resp.json()
+          if (cfg.providers && !localStorage.getItem('settings/credentials/providers')) {
+            localStorage.setItem('settings/credentials/providers', JSON.stringify(cfg.providers))
+            const added = {}
+            Object.keys(cfg.providers).forEach(k => { added[k] = true })
+            localStorage.setItem('settings/providers/added', JSON.stringify(added))
+          }
+          if (cfg.onboarding && localStorage.getItem('onboarding/completed') !== 'true') {
+            localStorage.setItem('onboarding/completed', 'true')
+          }
+        }
+      } catch(e) { /* config.json 不存在则走手动配置 */ }
+    })()
+    </script>
+
+    <!-- Open Graph Protocol -->
+    <meta property="og:title" content="地小理 - AI地理教师">
+    <meta property="og:site_name" content="地小理">
+    <meta property="og:image" content="https://airi.moeru.ai/open-graph.png">
+    <meta property="og:description" content="地小理 - 基于AI的智能地理教师，支持语音对话、知识问答和互动测验。">
+    <meta property="og:url" content="https://airi.moeru.ai/docs/en/">
+
+    <!-- Open Graph Protocol extension, Twitter cards -->
+    <meta name="twitter:title" content="地小理 - AI地理教师">
+    <meta name="twitter:description" content="地小理 - 基于AI的智能地理教师，支持语音对话、知识问答和互动测验。">
+    <meta name="twitter:image" content="https://airi.moeru.ai/open-graph.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="Moeru AI">
+    <script>
+      ;(function () {
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+        if (setting === 'light' || (prefersDark && setting !== 'dark'))
+          document.querySelector('#themeColor')?.setAttribute('content', 'rgb(255,255,255)')
+      })()
+    </script>
+    <script>
+      ;(function () {
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        const setting = localStorage.getItem('vueuse-color-scheme') || 'auto'
+        if (setting === 'dark' || (prefersDark && setting !== 'light'))
+          document.documentElement.classList.toggle('dark', true)
+      })()
+    </script>
+    <!-- Privacy-friendly analytics by Plausible -->
+    <script async src="https://moeru-ai-airi-helper.kwaa.workers.dev/remote-assets/page-external-data/js/script.js"></script>
+    <script>
+      window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+      plausible.init({
+        endpoint: "https://moeru-ai-airi-helper.kwaa.workers.dev/api/v1/page-external-data/submit"
+      })
+    </script>
+    <script src="/assets/js/CubismSdkForWeb-5-r.3/Core/live2dcubismcore.min.js"></script>
+    <script type="module" crossorigin src="/assets/index-CWPxJ1qw.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/_plugin-vue_export-helper-BPRVag0c.js">
+    <link rel="modulepreload" crossorigin href="/assets/chunk-DseTPa7n.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-ClBMtM1g.js">
+    <link rel="modulepreload" crossorigin href="/assets/vue.runtime.esm-bundler-Dq8_DP2J.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-bph4x_wQ.js">
+    <link rel="modulepreload" crossorigin href="/assets/src-Dp1Rsyu3.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-DYUg2Ipu.js">
+    <link rel="modulepreload" crossorigin href="/assets/pinia-Ri5ra0zN.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-FKzJWIkO.js">
+    <link rel="modulepreload" crossorigin href="/assets/src-2W_x4s95.js">
+    <link rel="modulepreload" crossorigin href="/assets/auth-BpoxISca.js">
+    <link rel="modulepreload" crossorigin href="/assets/vue-i18n.runtime--zWArqVT.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-zGAUkv8B.js">
+    <link rel="modulepreload" crossorigin href="/assets/index.browser-D5RQAaZE.js">
+    <link rel="modulepreload" crossorigin href="/assets/stream-transcription-CMzvhIrE.js">
+    <link rel="modulepreload" crossorigin href="/assets/coordinator-BCB2gPrB.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-local-storage-manual-reset-BLe8_0ec.js">
+    <link rel="modulepreload" crossorigin href="/assets/general-CnW3GVDf.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-DqDRkbpA2.js">
+    <link rel="modulepreload" crossorigin href="/assets/core-ZJu9UlLe.js">
+    <link rel="modulepreload" crossorigin href="/assets/artistry-DkqVQA2K.js">
+    <link rel="modulepreload" crossorigin href="/assets/airi-card-DCAoLsRT.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-analytics-Da6UtdM5.js">
+    <link rel="modulepreload" crossorigin href="/assets/devtools-lag-CWaqVjq9.js">
+    <link rel="modulepreload" crossorigin href="/assets/__vite-browser-external-BF_uOdhW.js">
+    <link rel="modulepreload" crossorigin href="/assets/output-DJ7SNsQ1.js">
+    <link rel="modulepreload" crossorigin href="/assets/audio-Ch0rGMRn.js">
+    <link rel="modulepreload" crossorigin href="/assets/settings-CoZybj84.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-D97NJS6d.js">
+    <link rel="modulepreload" crossorigin href="/assets/clamp-iYb7hR5L.js">
+    <link rel="modulepreload" crossorigin href="/assets/three.module-D0PqIStG.js">
+    <link rel="modulepreload" crossorigin href="/assets/tres-bzEoqyyI.js">
+    <link rel="modulepreload" crossorigin href="/assets/sleep-C6ci4Tdh.js">
+    <link rel="modulepreload" crossorigin href="/assets/index-DoHiaFQM-DMaauzhY.js">
+    <link rel="modulepreload" crossorigin href="/assets/websocket-inspector-DHriKFb2.js">
+    <link rel="modulepreload" crossorigin href="/assets/composables-gZV6IJCs.js">
+    <link rel="modulepreload" crossorigin href="/assets/DialogTitle-CyxG0fH7.js">
+    <link rel="modulepreload" crossorigin href="/assets/vue-router-CxcU0D79.js">
+    <link rel="modulepreload" crossorigin href="/assets/widgets-DanIxlfs.js">
+    <link rel="modulepreload" crossorigin href="/assets/animation-h5g9_aBb.js">
+    <link rel="modulepreload" crossorigin href="/assets/browser-CCOSRFSH.js">
+    <link rel="modulepreload" crossorigin href="/assets/tts-session-DBN2glz4.js">
+    <link rel="modulepreload" crossorigin href="/assets/libs-BssqbpZm.js">
+    <link rel="modulepreload" crossorigin href="/assets/vue-BUyt4jAs.js">
+    <link rel="modulepreload" crossorigin href="/assets/background-BuHDETU0.js">
+    <link rel="modulepreload" crossorigin href="/assets/auth-DrRrVAmV.js">
+    <link rel="modulepreload" crossorigin href="/assets/constants-B-ngFrXo.js">
+    <link rel="modulepreload" crossorigin href="/assets/twitter-CQmpnWxb.js">
+    <link rel="modulepreload" crossorigin href="/assets/onboarding-CK4ruKXI.js">
+    <link rel="modulepreload" crossorigin href="/assets/basic-input-file-FCykGnja.js">
+    <link rel="modulepreload" crossorigin href="/assets/components-zpZs93OE.js">
+    <link rel="modulepreload" crossorigin href="/assets/lib-SNrfGoc8.js">
+    <link rel="modulepreload" crossorigin href="/assets/HeaderLink-ZHWM_LAi.js">
+    <link rel="modulepreload" crossorigin href="/assets/use-io-tracer-Bj2FvwHo.js">
+    <link rel="modulepreload" crossorigin href="/assets/process.worklet-BPMekcFC.js">
+    <link rel="modulepreload" crossorigin href="/assets/hearing-DpIY-FY6.js">
+    <link rel="modulepreload" crossorigin href="/assets/dist-BrCU_rIU.js">
+    <link rel="modulepreload" crossorigin href="/assets/speech-runtime-ZVa9Sx3u.js">
+    <link rel="modulepreload" crossorigin href="/assets/constants-UswiGeuy.js">
+    <link rel="modulepreload" crossorigin href="/assets/renderer-ggL8vq6p.js">
+    <link rel="modulepreload" crossorigin href="/assets/chat-BUpFtvB8.js">
+    <link rel="modulepreload" crossorigin href="/assets/llm-streaming-control-CAsijMBA.js">
+    <link rel="stylesheet" crossorigin href="/assets/src-ivGgFypx.css">
+    <link rel="stylesheet" crossorigin href="/assets/widgets-BoZ4nBeb.css">
+    <link rel="stylesheet" crossorigin href="/assets/components-BieYmJaM.css">
+    <link rel="stylesheet" crossorigin href="/assets/HeaderLink-DXmGw0Kt.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-BTQZ8GhP.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body class="font-sans">
+    <div id="app"></div>
+    <noscript> This website requires JavaScript to function properly. Please enable JavaScript to continue. </noscript>
+  </body>
+</html>

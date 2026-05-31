@@ -1,0 +1,11 @@
+{
+  "providers": {
+    "deepseek": {
+      "apiKey": "sk-8395707f2deb45e9b433869033592cc3",
+      "baseUrl": "https://api.deepseek.com/v1"
+    }
+  },
+  "onboarding": {
+    "completed": true
+  }
+}
